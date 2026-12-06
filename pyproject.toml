@@ -1,0 +1,16 @@
+[project]
+name = "photoprism-mcp"
+version = "0.1.0"
+description = "stdio MCP for a local PhotoPrism library"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "mcp>=1.9",
+]
+
+[project.scripts]
+photoprism-mcp = "photoprism_mcp:main"
+
+[build-system]
+requires = ["uv_build>=0.12.15,<0.13.0"]
+build-backend = "uv_build"
